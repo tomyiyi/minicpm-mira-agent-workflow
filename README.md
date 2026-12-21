@@ -26,11 +26,20 @@ Worker 执行 (AX / CDP / Shell) + 产物 SHA-256 落盘
 原地 PATCH 更新原消息卡片（群聊自动脱敏）
 ```
 
-## 核心设计指标（脱敏测试验证）
-- 交错双单回执绑定：零串聊
+## 核心设计指标（零依赖单元测试验证）
+- 交错双单回执绑定：零串聊（`chat_id` + `message_id` 强绑定）
 - 重复事件投递：幂等命中同单（`deduplicated=True`）
 - 同执行者自审：`403 independent_verifier_required`
 - 群聊脱敏：自动屏蔽邮箱、密钥、本地绝对路径
+
+## 快速验证
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+## 目录结构
+- `src/ledger.py`：零依赖 SQLite WAL `Task Ledger` 核心状态机与群聊脱敏
+- `tests/test_ledger.py`：四大工程红线完整单元测试
 
 ## 致谢
 感谢 OpenBMB 与面壁智能开源 MiniCPM 系列模型，以及相关开源社区工具。
