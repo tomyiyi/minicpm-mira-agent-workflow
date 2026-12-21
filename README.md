@@ -1,5 +1,8 @@
 # MiniCPM-V × Agent 协同工作流（原消息绑定 + 独立验收闭环）
 
+![minicpm-mira-agent-workflow cover](assets/cover.png)
+
+
 > 作者：汤彪龙（tom） · 个人开发者 · 联系邮箱：`6691770@qq.com`
 >
 > 面向 OpenBMB 火种计划（Agent 赛段）的工程实践仓库：展示如何以 `MiniCPM-V-4.7-35B-A3B` 作为轻量视觉质检节点，结合任务账本（Task Ledger）、无障碍树（AX）与后台 CDP 浏览器协议，构建可审计、零串聊、禁止自审的桌面 Agent 协同架构。
