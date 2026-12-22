@@ -46,3 +46,7 @@ python3 -m unittest discover -s tests -v
 
 ## 致谢
 感谢 OpenBMB 与面壁智能开源 MiniCPM 系列模型，以及相关开源社区工具。
+
+---
+
+> **还没有 Mira？** 查看 [3 分钟上手 & 拿满 $15 新人礼指南](https://tomyiyi.github.io/mira-guide.html)（没邀请码只能领 $5，填 `3DBEVRV5` 多拿 $10，注册 7 天内可补填）。
